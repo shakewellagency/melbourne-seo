@@ -1,0 +1,9 @@
+{
+  "name": "shakewellagency/melbourne-seo",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "classmap": [
+      "."
+    ]
+  }
+}
